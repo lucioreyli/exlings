@@ -21,4 +21,4 @@
 # 1. Add a comment above the IO.puts line explaining what it does
 # 2. Make the code print "Comments are awesome!"
 
-IO.puts("???")
+IO.puts("Comments are awesome!")

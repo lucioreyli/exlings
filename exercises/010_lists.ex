@@ -28,10 +28,10 @@
 # Create the lists with the correct values
 
 # Create a list with numbers 1, 2, 3
-numbers = ???
+numbers = [1, 2, 3]
 
 # Create a list with strings "red", "green", "blue"
-colors = ???
+colors = ["red", "green", "blue"]
 
 IO.puts("Numbers: #{inspect(numbers)}")
 IO.puts("Colors: #{inspect(colors)}")

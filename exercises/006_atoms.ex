@@ -30,9 +30,11 @@
 # Your task:
 # Replace ??? with the correct atoms
 
-status = ???  # Should be :ok
+# Should be :ok
+status = :ok
 
-message_type = ???  # Should be :success
+# Should be :success
+message_type = :success
 
 # inspect/1 helps us see the internal representation
 IO.puts("Status: #{inspect(status)}")

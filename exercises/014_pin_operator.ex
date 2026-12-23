@@ -35,6 +35,6 @@
 
 expected_status = :ok
 
-{???, value} = {:ok, 100}
+{^expected_status, value} = {:ok, 100}
 
 IO.puts("Status matched! Value: #{value}")

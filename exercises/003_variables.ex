@@ -24,7 +24,7 @@
 # Your task:
 # Replace ??? with the number 42 to bind it to the variable
 
-answer = ???
+answer = 42
 
 # This line prints the value of 'answer' inside the string
 IO.puts("The answer is: #{answer}")

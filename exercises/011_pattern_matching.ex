@@ -28,6 +28,7 @@
 # Your task:
 # Use pattern matching to extract x and y from the tuple
 
-{x, y} = ???  # Should match the tuple {5, 10}
+# Should match the tuple {5, 10}
+{x, y} = {5, 10}
 
 IO.puts("x = #{x}, y = #{y}")

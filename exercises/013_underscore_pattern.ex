@@ -25,6 +25,6 @@
 # Your task:
 # Extract only the status from the tuple, ignoring the error message
 
-{status, ???} = {:error, "File not found"}
+{status, _} = {:error, "File not found"}
 
 IO.puts("Status: #{status}")

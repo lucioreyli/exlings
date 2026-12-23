@@ -29,4 +29,4 @@
 # Fix the code below by adding the string "Hello, World!" as an
 # argument to IO.puts()
 
-IO.puts()
+IO.puts("Hello, World!")

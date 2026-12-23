@@ -24,8 +24,8 @@
 # 1. Create a variable 'name' with your name as a string
 # 2. Use <> to concatenate "Hello, " with your name and "!"
 
-name = ???
+name = "MaxMaxMax"
 
-greeting = "Hello, " ??? name ??? "!"
+greeting = "Hello, " <> name <> "!"
 
 IO.puts(greeting)

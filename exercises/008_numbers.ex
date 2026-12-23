@@ -30,9 +30,11 @@
 # Your task:
 # Create the correct types of numbers
 
-my_integer = ???  # Any integer you like
+# Any integer you like
+my_integer = 118
 
-my_float = ???  # Any float you like (must have decimal point!)
+# Any float you like (must have decimal point!)
+my_float = 18.46
 
 # Let's check the types!
 IO.puts("Integer: #{my_integer}, is integer? #{is_integer(my_integer)}")

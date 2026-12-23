@@ -33,6 +33,6 @@
 # Your task:
 # Extract the coordinates (x and y) from the nested structure
 
-{:point, ???} = {:point, {10, 20}}
+{:point, {x, y}} = {:point, {10, 20}}
 
 IO.puts("x = #{x}, y = #{y}")

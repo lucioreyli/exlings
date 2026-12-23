@@ -25,13 +25,13 @@
 # Replace ??? with the correct operators to make the calculations work
 
 # Calculate 10 + 5
-sum = 10 ??? 5
+sum = 10 + 5
 
 # Calculate 20 - 8
-difference = 20 ??? 8
+difference = 20 - 8
 
 # Calculate 6 * 7
-product = 6 ??? 7
+product = 6 * 7
 
 IO.puts("Sum: #{sum}")
 IO.puts("Difference: #{difference}")

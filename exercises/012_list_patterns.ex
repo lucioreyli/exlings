@@ -29,7 +29,8 @@
 # Your task:
 # Use pattern matching to extract the first element and the rest
 
-[first | rest] = ???  # Should match [1, 2, 3, 4]
+# Should match [1, 2, 3, 4]
+[first | rest] = [1, 2, 3, 4]
 
 IO.puts("First: #{first}")
 IO.puts("Rest: #{inspect(rest)}")

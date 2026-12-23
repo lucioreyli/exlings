@@ -33,9 +33,11 @@
 # Your task:
 # Replace ??? with boolean values (true or false) to make the statements correct
 
-is_elixir_fun = ???  # Is learning Elixir fun? (true)
+# Is learning Elixir fun? (true)
+is_elixir_fun = true
 
-is_earth_flat = ???  # Is the Earth flat? (false)
+# Is the Earth flat? (false)
+is_earth_flat = false
 
 result = is_elixir_fun and not is_earth_flat
 

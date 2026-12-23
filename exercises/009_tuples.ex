@@ -26,10 +26,10 @@
 # Create tuples with the correct values
 
 # Create a tuple with :ok and the number 42
-status_tuple = ???
+status_tuple = {:ok, 42}
 
 # Create a tuple with coordinates 100, 200
-coordinates = ???
+coordinates = {100, 200}
 
 IO.puts("Status: #{inspect(status_tuple)}")
 IO.puts("Coordinates: #{inspect(coordinates)}")
